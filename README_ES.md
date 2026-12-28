@@ -1,3 +1,4 @@
+
 <p align="center">
   <img src="assets/logo.svg" width="160" alt="Logo de 3DPrintingManagement">
 </p>
@@ -7,6 +8,10 @@
 **Software gratuito para la gestión de impresión 3D en macOS.**
 
 [English](README.md) | [Español](README_ES.md)
+
+![Versión](https://img.shields.io/badge/versión-1.1.0-blue)
+![Plataforma](https://img.shields.io/badge/plataforma-macOS-lightgrey)
+![Licencia](https://img.shields.io/badge/licencia-Uso%20gratuito-green)
 
 ## Acerca del software
 
@@ -21,6 +26,19 @@ La aplicación reúne herramientas esenciales de gestión en un solo entorno, pe
 - **Gestión de clientes:** Administración de la información de los clientes.
 - **Gestión de materiales:** Organización de filamentos y materiales de impresión.
 - **Gestión de impresoras:** Administración de impresoras 3D y su mantenimiento.
+- **Búsqueda y filtrado de trabajos:** Búsqueda de trabajos de impresión y filtrado por estado: cotizados, impresos, entregados o incompletos.
+- **Seguimiento de trabajos:** Visualización de la información del cliente y del estado del trabajo directamente desde el menú de archivos.
+- **Interfaz multilingüe:** Disponible en inglés y español.
+
+## Novedades de la versión 1.1.0
+
+- Mejoras en el buscador de trabajos de impresión.
+- Incorporación de filtros por estado: cotizados, impresos, entregados e incompletos.
+- Visualización del cliente y estado del trabajo en el menú de archivos.
+- Mejoras en la interfaz de usuario y navegación.
+- Actualización de las traducciones al inglés y español.
+
+[Consultar las notas de lanzamiento](https://github.com/LabCenterDevelopment/3DPrintingManagement/releases/tag/v1.1.0)
 
 ## Capturas de pantalla
 
@@ -29,7 +47,7 @@ La aplicación reúne herramientas esenciales de gestión en un solo entorno, pe
 Consulta los proyectos de impresión, placas, tiempos estimados de impresión, consumo de materiales e información de laminado.
 
 <p align="center">
-  <img src="assets/screenshots/project-overview.png" width="850" alt="Resumen del proyecto">
+  <img src="assets/screenshots/esp/proyecto.png" width="850" alt="Resumen del proyecto">
 </p>
 
 ### Estimación de costos
@@ -37,7 +55,7 @@ Consulta los proyectos de impresión, placas, tiempos estimados de impresión, c
 Calcula los costos de impresión considerando los materiales, la operación de la máquina, la mano de obra y los márgenes de ganancia, incluyendo proyectos de impresión multimaterial y multicolor.
 
 <p align="center">
-  <img src="assets/screenshots/cost-estimation.png" width="850" alt="Estimación de costos">
+  <img src="assets/screenshots/esp/presupuesto.png" width="850" alt="Estimación de costos">
 </p>
 
 ### Configuración del taller
@@ -45,7 +63,7 @@ Calcula los costos de impresión considerando los materiales, la operación de l
 Administra la información de la empresa, las impresoras 3D, los catálogos de filamentos y los precios de los materiales desde un panel de configuración centralizado.
 
 <p align="center">
-  <img src="assets/screenshots/workshop-settings.png" width="600" alt="Configuración del taller">
+  <img src="assets/screenshots/esp/configuraciones.png" width="600" alt="Configuración del taller">
 </p>
 
 ## Descarga
@@ -53,6 +71,8 @@ Administra la información de la empresa, las impresoras 3D, los catálogos de f
 3DPrintingManagement está disponible de forma gratuita.
 
 [**Descargar la última versión para macOS**](https://github.com/LabCenterDevelopment/3DPrintingManagement/releases/latest)
+
+[Consultar todas las versiones](https://github.com/LabCenterDevelopment/3DPrintingManagement/releases)
 
 ## Requisitos del sistema
 
@@ -84,6 +104,8 @@ La documentación y el manual de usuario se encuentran en desarrollo y estarán 
 Tu apoyo contribuye a financiar el desarrollo continuo, mantenimiento, pruebas y futuras mejoras de la aplicación.
 
 [**Apóyanos a través de GitHub Sponsors**](https://github.com/sponsors/LabCenterDevelopment)
+
+También puedes apoyar el proyecto mediante PayPal utilizando el botón Sponsor de este repositorio.
 
 Cada contribución ayuda a mantener este proyecto activo y accesible.
 

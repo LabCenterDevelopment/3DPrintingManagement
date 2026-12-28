@@ -1,3 +1,4 @@
+
 <p align="center">
   <img src="assets/logo.svg" width="160" alt="3DPrintingManagement Logo">
 </p>
@@ -7,6 +8,10 @@
 **Free management software for 3D printing on macOS.**
 
 [English](README.md) | [Español](README_ES.md)
+
+![Version](https://img.shields.io/badge/version-1.1.0-blue)
+![Platform](https://img.shields.io/badge/platform-macOS-lightgrey)
+![License](https://img.shields.io/badge/license-Free%20to%20use-green)
 
 ## About
 
@@ -21,6 +26,19 @@ The application brings together essential management tools in a single environme
 - **Customer management:** Manage customer information.
 - **Material management:** Organize filaments and printing materials.
 - **Printer management:** Manage 3D printers and their maintenance.
+- **Job search and filtering:** Search printing jobs and filter them by status: quoted, printed, delivered, or incomplete.
+- **Job tracking:** View customer information and job status directly from the file menu.
+- **Multilingual interface:** Available in English and Spanish.
+
+## What's New in Version 1.1.0
+
+- Enhanced print job search functionality.
+- Added job status filters for quoted, printed, delivered, and incomplete jobs.
+- Added customer information and job status to the file menu.
+- Improved user interface and navigation.
+- Updated English and Spanish localization.
+
+[View release notes](https://github.com/LabCenterDevelopment/3DPrintingManagement/releases/tag/v1.1.0)
 
 ## Screenshots
 
@@ -29,7 +47,7 @@ The application brings together essential management tools in a single environme
 Inspect printing projects, build plates, estimated printing times, material consumption, and slicing information.
 
 <p align="center">
-  <img src="assets/screenshots/project-overview.png" width="850" alt="Project Overview">
+  <img src="assets/screenshots/eng/project-overview.png" width="850" alt="Project Overview">
 </p>
 
 ### Cost Estimation
@@ -37,7 +55,7 @@ Inspect printing projects, build plates, estimated printing times, material cons
 Calculate printing costs by considering materials, machine operation, labor, and profit margins, including multi-material and multi-color printing projects.
 
 <p align="center">
-  <img src="assets/screenshots/cost-estimation.png" width="850" alt="Cost Estimation">
+  <img src="assets/screenshots/eng/cost-estimation.png" width="850" alt="Cost Estimation">
 </p>
 
 ### Workshop Configuration
@@ -45,7 +63,7 @@ Calculate printing costs by considering materials, machine operation, labor, and
 Manage company information, 3D printers, filament catalogs, and material prices from a centralized configuration panel.
 
 <p align="center">
-  <img src="assets/screenshots/workshop-settings.png" width="600" alt="Workshop Configuration">
+  <img src="assets/screenshots/eng/workshop-settings.png" width="600" alt="Workshop Configuration">
 </p>
 
 ## Download
@@ -53,6 +71,8 @@ Manage company information, 3D printers, filament catalogs, and material prices 
 3DPrintingManagement is available free of charge.
 
 [**Download the latest version for macOS**](https://github.com/LabCenterDevelopment/3DPrintingManagement/releases/latest)
+
+[View all releases](https://github.com/LabCenterDevelopment/3DPrintingManagement/releases)
 
 ## System Requirements
 
