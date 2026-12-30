@@ -135,9 +135,14 @@ Depending on your system security settings, Microsoft Defender SmartScreen may d
 
 Always download the installer from the official GitHub repository and verify its SHA-256 checksum before installation.
 
-## Documentation
+## Documentation and Community
 
 User documentation is currently under development and will be available in English and Spanish.
+
+In the meantime, join our community to ask questions, share experiences, discuss ideas, and stay informed about the development of 3DPrintingManagement.
+
+- [Welcome to 3DPrintingManagement!](https://github.com/LabCenterDevelopment/3DPrintingManagement/discussions/1)
+- [Explore GitHub Discussions](https://github.com/LabCenterDevelopment/3DPrintingManagement/discussions)
 
 ## Support the Project
 

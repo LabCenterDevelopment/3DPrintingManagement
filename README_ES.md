@@ -135,9 +135,14 @@ Dependiendo de la configuración de seguridad de tu sistema, Microsoft Defender 
 
 Descarga siempre el instalador desde el repositorio oficial de GitHub y verifica su integridad mediante el archivo SHA-256 antes de instalarlo.
 
-## Documentación
+## Documentación y comunidad
 
 La documentación de usuario se encuentra actualmente en desarrollo y estará disponible en inglés y español.
+
+Mientras tanto, únete a nuestra comunidad para realizar preguntas, compartir experiencias, conversar sobre ideas y mantenerte informado sobre el desarrollo de 3DPrintingManagement.
+
+- [¡Bienvenidos a 3DPrintingManagement!](https://github.com/LabCenterDevelopment/3DPrintingManagement/discussions/2)
+- [Explorar GitHub Discussions](https://github.com/LabCenterDevelopment/3DPrintingManagement/discussions)
 
 ## Apoya el proyecto
 
